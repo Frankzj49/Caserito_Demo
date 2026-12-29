@@ -14,6 +14,8 @@ Las cuentas son compartidas: lo que hagas lo pueden ver otras personas y los dat
 
 ## Capturas
 
+![Pantalla de caja con una venta en curso de tres productos y su total](capturas/caja.jpg)
+
 ![Pantalla de acceso de la demo, con los botones para entrar como administrador o a la caja](capturas/acceso.png)
 
 ![Lista de productos del panel de administración, con categoría, proveedor, precio y stock](capturas/productos.jpg)
