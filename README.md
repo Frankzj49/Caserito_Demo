@@ -6,11 +6,17 @@ Sistema web de punto de venta y gestión para minimarkets y negocios de barrio e
 
 ## Demo en línea
 
-Enlace: _pendiente de publicar_
+**https://caserito-demo.web.app**
+
+En la pantalla de acceso hay dos botones: **Entrar como administrador** y **Entrar a la caja**. El PIN de la caja es `1111` o `2222`.
+
+Las cuentas son compartidas: lo que hagas lo pueden ver otras personas y los datos se restauran cada cierto tiempo.
 
 ## Capturas
 
 ![Pantalla de acceso de la demo, con los botones para entrar como administrador o a la caja](capturas/acceso.png)
+
+![Lista de productos del panel de administración, con categoría, proveedor, precio y stock](capturas/productos.jpg)
 
 ## Qué hace
 
