@@ -1,1 +1,41 @@
-# Caserito_Demo
+# Caserito · Demo
+
+Sistema web de punto de venta y gestión para minimarkets y negocios de barrio en Chile.
+
+> Esta demo usa **datos ficticios**. El código fuente es privado; este repositorio solo presenta el proyecto.
+
+## Demo en línea
+
+Enlace: _pendiente de publicar_
+
+## Capturas
+
+![Pantalla de acceso de la demo, con los botones para entrar como administrador o a la caja](capturas/acceso.png)
+
+## Qué hace
+
+**Caja**
+- El empleado se identifica con un PIN y abre su turno con el efectivo inicial.
+- Venta por nombre o con lector de códigos de barras, por unidad o por peso.
+- Cobro en efectivo (con vuelto) o tarjeta, y comprobante interno imprimible.
+- Retiros, ingresos y cierre de turno con conteo de efectivo.
+
+**Administrador**
+- Productos, categorías, proveedores y ajuste de stock.
+- Cajas y empleados.
+- Notificaciones de actividad y stock.
+- Aprobación en tiempo real de descuentos, cambios de precio, productos quitados y anulaciones.
+
+## Tecnologías
+
+- Vue 3, Vite, Pinia y Vue Router (JavaScript)
+- Firebase Authentication, Cloud Firestore y Hosting
+- Reglas de seguridad de Firestore con pruebas automáticas
+
+## Estado
+
+En desarrollo. Todavía no incluye historial completo de ventas en el panel, importación desde CSV ni modo sin conexión. El comprobante no es una boleta tributaria.
+
+## Derechos
+
+Todos los derechos reservados.
